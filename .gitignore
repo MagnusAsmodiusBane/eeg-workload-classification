@@ -1,0 +1,18 @@
+# data and outputs
+data/
+data_cache/
+results/*.pt
+*.npy
+*.npz
+*.edf
+*.mat
+
+# python / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+wandb/
+.DS_Store
+Thumbs.db

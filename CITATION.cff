@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+type: software
+title: "EEG Mental-Workload Classification: CNN and CNN-attention hybrid models with subject-wise evaluation"
+authors:
+  - family-names: Bhardwaj
+    given-names: Swastik
+repository-code: "https://github.com/MagnusAsmodiusBane/eeg-workload-classification"
+license: MIT
+date-released: 2026-12-06
+keywords:
+  - EEG
+  - mental workload
+  - deep learning
+  - EEGNet
+  - TSception
+  - Transformer
+  - ATCNet
+  - cross-subject
